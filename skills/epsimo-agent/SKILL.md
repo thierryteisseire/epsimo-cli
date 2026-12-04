@@ -3,6 +3,8 @@ name: epsimo-agent
 description: Comprehensive Epsimo AI platform SDK and CLI for managing agents, projects, threads, Virtual Database, and frontend design. Build AI apps with persistent state, streaming conversations, and React UI kit.
 ---
 
+> Deprecated: this skill moved to https://github.com/epsimoai/epsimo-agents. Install it with npx skills add epsimoai/epsimo-agents.
+
 # Epsimo Agent Framework
 
 > [!NOTE]
